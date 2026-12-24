@@ -1,0 +1,11 @@
+- insert:
+    - id: compaction-reasoning-offload
+      name: dsh-compaction-reasoning-offload
+      config:
+        keepLastAssistantTurns: 1
+        keepMode: recent
+        archivePath: ''
+        enabled: true
+        autoTrigger: false
+        trigger: manual
+        minReasoningChars: 0
