@@ -17,7 +17,7 @@
     "settings.js",
     "cordis.patch.yml"
   ],
-  "description": "把历史 assistant/message 的 reasoning 块从模型可见上下文里投影掉，原始日志一字不改；适配 DSH 0.2.0-rc.2 / 0.2.2-rc.3，带设置页开关卡片",
+  "description": "把历史 assistant/message 的 reasoning 块从模型可见上下文里投影掉，原始日志一字不改；适配 DSH 0.2.x（>=0.2.0-rc.2，含 0.2.2-rc.5），带设置页开关卡片",
   "dsh": {
     "bundle": {
       "patch": "./cordis.patch.yml"
