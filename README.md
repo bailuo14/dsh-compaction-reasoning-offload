@@ -2,7 +2,7 @@
 
 把历史 `reasoning` 块从模型可见上下文里投影掉，**原始会话日志一字不改**，随时可恢复。
 
-理论上适配 `DSH 0.2.0-rc.2起的0.2.x这一代,如果需要更新版本的更新请到b站`
+适配 DSH `0.2.0-rc.2` 起的 0.2.x 这一代（含 `0.2.2-rc.5`）；需要更新版本的更新请到 B 站
 带一个能在设置页直接点的开关卡片。
 
 ---
@@ -70,7 +70,7 @@ node patch-rc2.mjs --check    # 查状态
 node patch-rc2.mjs --rollback # 回滚，备份 index.js.bak-before-plugin-record
 ```
 
-4. 重启 DSH。`0.2.2-rc.3` 走官方 `appendPluginRecord`，不需要第 3 步。
+4. 重启 DSH。`0.2.2-rc.3` 及之后的 0.2.x（含 `0.2.2-rc.5`）走官方 `appendPluginRecord`，不需要第 3 步。
 
 运行时状态写在 `DSH_HOME/reasoning-offload/settings.json`（temp + rename），**它覆盖配置树**，所以设置页改的值重启后仍在。
 
